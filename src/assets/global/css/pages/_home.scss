@@ -1,0 +1,195 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.home {
+  // Hero Section
+  &__hero {
+    position: relative;
+    min-height: 600px;
+    @include flex-center;
+    @include flex-column;
+    text-align: center;
+    padding: $spacing-5xl $spacing-lg;
+    overflow: hidden;
+    
+    @include md {
+      min-height: 700px;
+    }
+    
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(
+        circle at 50% 50%,
+        rgba(37, 99, 235, 0.1) 0%,
+        transparent 50%
+      );
+      pointer-events: none;
+    }
+  }
+  
+  &__hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+  }
+  
+  &__title {
+    font-size: $font-size-4xl;
+    font-weight: $font-weight-bold;
+    margin-bottom: $spacing-lg;
+    line-height: 1.1;
+    @include gradient-text($color-primary-light, $color-secondary-light);
+    
+    @include md {
+      font-size: $font-size-5xl;
+    }
+    
+    @include lg {
+      font-size: $font-size-6xl;
+    }
+  }
+  
+  &__subtitle {
+    font-size: $font-size-base;
+    color: $color-text-secondary;
+    margin-bottom: $spacing-3xl;
+    max-width: 700px;
+    line-height: 1.6;
+    
+    @include md {
+      font-size: $font-size-lg;
+    }
+    
+    @include lg {
+      font-size: $font-size-xl;
+    }
+  }
+  
+  &__cta {
+    display: flex;
+    gap: $spacing-md;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  // Features Section
+  &__features {
+    @include container;
+    padding: $spacing-4xl $spacing-lg;
+    
+    @include md {
+      padding: $spacing-5xl $spacing-lg;
+    }
+  }
+  
+  &__section-title {
+    text-align: center;
+    font-size: $font-size-3xl;
+    margin-bottom: $spacing-3xl;
+    
+    @include md {
+      font-size: $font-size-4xl;
+    }
+  }
+  
+  &__features-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $spacing-2xl;
+    
+    @include md {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    
+    @include lg {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  &__feature {
+    padding: $spacing-2xl;
+    background: $color-bg-card;
+    border: 1px solid $color-border;
+    border-radius: $radius-xl;
+    transition: all $transition-base;
+    
+    &:hover {
+      border-color: $color-primary;
+      transform: translateY(-4px);
+      box-shadow: $shadow-xl;
+    }
+  }
+  
+  &__feature-icon {
+    width: 48px;
+    height: 48px;
+    @include flex-center;
+    background: $color-primary;
+    border-radius: $radius-lg;
+    margin-bottom: $spacing-lg;
+    font-size: $font-size-2xl;
+  }
+  
+  &__feature-title {
+    font-size: $font-size-xl;
+    margin-bottom: $spacing-md;
+  }
+  
+  &__feature-description {
+    color: $color-text-secondary;
+    font-size: $font-size-sm;
+  }
+  
+  // Showcase Section
+  &__showcase {
+    @include container;
+    padding: $spacing-4xl $spacing-lg;
+    
+    @include md {
+      padding: $spacing-5xl $spacing-lg;
+    }
+  }
+  
+  &__showcase-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $spacing-xl;
+    
+    @include md {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    
+    @include lg {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  // CTA Section
+  &__cta-section {
+    @include container;
+    padding: $spacing-4xl $spacing-lg $spacing-5xl;
+    text-align: center;
+  }
+  
+  &__cta-box {
+    padding: $spacing-4xl $spacing-2xl;
+    background: linear-gradient(135deg, $color-primary, $color-secondary);
+    border-radius: $radius-2xl;
+    
+    h2 {
+      color: $color-text;
+      margin-bottom: $spacing-lg;
+    }
+    
+    p {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: $font-size-lg;
+      margin-bottom: $spacing-2xl;
+    }
+  }
+}

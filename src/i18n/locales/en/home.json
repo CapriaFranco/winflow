@@ -1,0 +1,48 @@
+{
+  "hero": {
+    "title": "Transform your Windows",
+    "subtitle": "Animated and static wallpapers in 4K, ready-to-use configs and complete guides",
+    "cta": {
+      "primary": "Explore Wallpapers",
+      "secondary": "View Guides"
+    }
+  },
+  "features": {
+    "title": "Everything you need",
+    "items": {
+      "wallpapers": {
+        "title": "Premium Wallpapers",
+        "description": "Animated and static backgrounds in 4K, 2K and 1080p optimized for Windows"
+      },
+      "configs": {
+        "title": "JSON Configurations",
+        "description": "Custom Taskbar and Start Menu ready to import"
+      },
+      "guides": {
+        "title": "Detailed Guides",
+        "description": "Step-by-step tutorials to customize your system"
+      },
+      "multilang": {
+        "title": "Multi-language",
+        "description": "Content available in Spanish, English and Portuguese"
+      },
+      "organized": {
+        "title": "Well Organized",
+        "description": "Categories, filters and search to find what you need"
+      },
+      "free": {
+        "title": "Free and Open Source",
+        "description": "All content is free and open source"
+      }
+    }
+  },
+  "showcase": {
+    "title": "Featured Themes",
+    "viewAll": "View all"
+  },
+  "cta": {
+    "title": "Ready to customize?",
+    "description": "Discover hundreds of wallpapers and configs to make your Windows unique",
+    "button": "Get started"
+  }
+}

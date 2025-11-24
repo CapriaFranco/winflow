@@ -1,0 +1,23 @@
+// ============================================
+// MAIN STYLES - Winflow
+// ============================================
+
+// 1. Variables and Mixins (must be first)
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// 2. Base styles
+@use 'base';
+
+// 3. Components
+@use 'components/button';
+@use 'components/card';
+@use 'components/header';
+@use 'components/footer';
+@use 'components/language-switcher';
+@use 'components/loader';
+@use 'components/tag';
+
+// 4. Pages
+@use 'pages/home';
+@use 'pages/wp';

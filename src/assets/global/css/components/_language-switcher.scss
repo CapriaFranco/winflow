@@ -1,0 +1,38 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.language-switcher {
+  display: flex;
+  gap: $spacing-xs;
+  background: $color-bg-card;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  padding: $spacing-xs;
+  
+  button {
+    padding: $spacing-xs $spacing-md;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    color: $color-text-secondary;
+    background: transparent;
+    border: none;
+    border-radius: $radius-sm;
+    cursor: pointer;
+    transition: all $transition-fast;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    
+    &:hover:not(:disabled):not(.active) {
+      color: $color-text;
+      background: $color-bg-hover;
+    }
+    
+    &:disabled,
+    &.active {
+      color: $color-text !important;
+      background: $color-primary !important;
+      cursor: default;
+      pointer-events: none;
+    }
+  }
+}

@@ -1,0 +1,182 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: $z-sticky;
+  background: rgba(10, 10, 10, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid $color-border;
+  
+  &__container {
+    @include container;
+    @include flex-between;
+    height: 80px;
+    position: relative;
+  }
+  
+  &__logo {
+    display: flex;
+    align-items: center;
+    z-index: $z-sticky + 2;
+    
+    img {
+      height: 36px;
+      width: auto;
+      transition: opacity $transition-fast;
+      
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+  }
+  
+  &__right {
+    display: flex;
+    align-items: center;
+    gap: $spacing-xl;
+    margin-left: auto;
+  }
+  
+  &__nav {
+    // Desktop
+    @include md {
+      display: flex;
+      align-items: center;
+      gap: $spacing-xl;
+    }
+    
+    // Mobile menu
+    @media (max-width: #{$breakpoint-md - 1px}) {
+      display: flex;
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 100%;
+      height: 100vh;
+      background: $color-bg;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: stretch;
+      padding: 120px $spacing-2xl $spacing-3xl;
+      gap: 0;
+      transition: right $transition-slow;
+      z-index: $z-sticky + 1;
+      overflow-y: auto;
+      
+      &--open {
+        right: 0;
+      }
+    }
+  }
+  
+  &__link {
+    color: $color-text-secondary;
+    font-weight: $font-weight-medium;
+    font-size: $font-size-sm;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    position: relative;
+    transition: color $transition-fast;
+    
+    @media (max-width: #{$breakpoint-md - 1px}) {
+      font-size: $font-size-2xl;
+      padding: $spacing-lg 0;
+      border-bottom: 1px solid $color-border;
+      text-align: left;
+      width: 100%;
+    }
+    
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: $color-primary;
+      transition: width $transition-base;
+      
+      @media (max-width: #{$breakpoint-md - 1px}) {
+        display: none;
+      }
+    }
+    
+    &:hover {
+      color: $color-text;
+      
+      &::after {
+        width: 100%;
+      }
+    }
+    
+    &--active {
+      color: $color-text;
+      
+      &::after {
+        width: 100%;
+      }
+    }
+  }
+  
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+    z-index: $z-sticky + 2;
+  }
+  
+  // Language switcher visibility
+  &__lang-desktop {
+    display: none;
+    
+    @include md {
+      display: block;
+    }
+  }
+  
+  &__nav-lang-mobile {
+    display: block;
+    margin-top: auto;
+    padding-top: $spacing-3xl;
+    
+    @include md {
+      display: none;
+    }
+  }
+  
+  // Mobile toggle button
+  &__mobile-toggle {
+    @include button-reset;
+    @include flex-center;
+    width: 40px;
+    height: 40px;
+    color: $color-text;
+    cursor: pointer;
+    transition: color $transition-fast;
+    
+    &:hover {
+      color: $color-primary-light;
+    }
+    
+    @include md {
+      display: none;
+    }
+  }
+  
+  // Overlay
+  &__overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: $z-sticky;
+    
+    @include md {
+      display: none;
+    }
+  }
+}

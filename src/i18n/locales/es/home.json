@@ -1,0 +1,48 @@
+{
+  "hero": {
+    "title": "Transforma tu Windows",
+    "subtitle": "Wallpapers animados y estáticos en 4K, configuraciones listas para usar y guías completas",
+    "cta": {
+      "primary": "Explorar Wallpapers",
+      "secondary": "Ver Guías"
+    }
+  },
+  "features": {
+    "title": "Todo lo que necesitas",
+    "items": {
+      "wallpapers": {
+        "title": "Wallpapers Premium",
+        "description": "Fondos animados y estáticos en 4K, 2K y 1080p optimizados para Windows"
+      },
+      "configs": {
+        "title": "Configuraciones JSON",
+        "description": "Taskbar y Menú Inicio personalizados listos para importar"
+      },
+      "guides": {
+        "title": "Guías Detalladas",
+        "description": "Tutoriales paso a paso para personalizar tu sistema"
+      },
+      "multilang": {
+        "title": "Multi-idioma",
+        "description": "Contenido disponible en español, inglés y portugués"
+      },
+      "organized": {
+        "title": "Bien Organizado",
+        "description": "Categorías, filtros y búsqueda para encontrar lo que necesitas"
+      },
+      "free": {
+        "title": "Gratis y Open Source",
+        "description": "Todo el contenido es gratuito y de código abierto"
+      }
+    }
+  },
+  "showcase": {
+    "title": "Temas Destacados",
+    "viewAll": "Ver todos"
+  },
+  "cta": {
+    "title": "¿Listo para personalizar?",
+    "description": "Descubre cientos de wallpapers y configuraciones para hacer tu Windows único",
+    "button": "Comenzar ahora"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Wallpapers",
+  "animated": "Animated",
+  "static": "Static",
+  "categories": "Categories",
+  "allCategories": "All",
+  "download": "Download",
+  "preview": "Preview",
+  "package": "Full package",
+  "search": "Search wallpapers",
+  "backToList": "Back to list",
+  "downloads": "Downloads",
+  "taskbar": "Taskbar JSON",
+  "menu": "Menu JSON",
+  "combo": "Full combination"
+}

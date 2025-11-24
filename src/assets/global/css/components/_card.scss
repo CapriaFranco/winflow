@@ -1,0 +1,64 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.card {
+  background: $color-bg-card;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  transition: all $transition-base;
+  
+  &:hover {
+    border-color: $color-border-light;
+    transform: translateY(-4px);
+    box-shadow: $shadow-xl;
+  }
+  
+  &__image {
+    position: relative;
+    width: 100%;
+    @include aspect-ratio(16, 9);
+    overflow: hidden;
+    background: $color-bg-elevated;
+    
+    img {
+      @include img-cover;
+      transition: transform $transition-slow;
+    }
+    
+    &:hover img {
+      transform: scale(1.05);
+    }
+  }
+  
+  &__content {
+    padding: $spacing-lg;
+  }
+  
+  &__title {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-semibold;
+    color: $color-text;
+    margin-bottom: $spacing-sm;
+    @include text-truncate;
+  }
+  
+  &__description {
+    font-size: $font-size-sm;
+    color: $color-text-secondary;
+    margin-bottom: $spacing-md;
+    @include text-clamp(2);
+  }
+  
+  &__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $spacing-sm;
+  }
+  
+  &__footer {
+    padding: $spacing-md $spacing-lg;
+    border-top: 1px solid $color-border;
+    @include flex-between;
+  }
+}

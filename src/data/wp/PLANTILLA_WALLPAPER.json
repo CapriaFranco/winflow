@@ -1,0 +1,98 @@
+{
+  "_comment": "PLANTILLA COMPLETA DE WALLPAPER - Copiar y adaptar para cada nuevo wallpaper",
+  "_instructions": "1. Copiar este objeto, 2. Cambiar todos los valores, 3. Agregar a list.json",
+  
+  "id": "wp-XXX",
+  "_id_comment": "ID único, formato: wp-001, wp-002, etc.",
+  
+  "title": "Nombre del Wallpaper",
+  "_title_comment": "Título descriptivo del wallpaper",
+  
+  "slug": "nombre-del-wallpaper",
+  "_slug_comment": "URL-friendly, sin espacios, minúsculas, guiones",
+  
+  "type": "a",
+  "_type_comment": "Tipo: 'a' = animado (video/gif), 's' = estático (imagen)",
+  "_type_options": ["a", "s"],
+  
+  "category": "anime",
+  "_category_comment": "Categoría principal del wallpaper",
+  "_category_options": ["anime", "movies", "games", "sports", "nature", "tech"],
+  
+  "tags": ["dark", "colorful", "minimal", "realistic"],
+  "_tags_comment": "Etiquetas descriptivas para búsqueda y filtrado",
+  "_tags_options": [
+    "dark", "light", "minimal", "colorful", "abstract", "realistic",
+    "neon", "retro", "futuristic", "vintage", "modern", "classic",
+    "peaceful", "energetic", "dramatic", "calm", "intense", "soft",
+    "urban", "nature", "space", "fantasy", "sci-fi", "cyberpunk"
+  ],
+  
+  "preview": {
+    "avif": "/wp/nombre-del-wallpaper/preview.avif",
+    "webp": "/wp/nombre-del-wallpaper/preview.webp",
+    "png": "/wp/nombre-del-wallpaper/preview.png"
+  },
+  "_preview_comment": "Imágenes de vista previa (16:9, ~800px ancho)",
+  "_preview_specs": "Tamaño recomendado: 800x450px, optimizado para web",
+  
+  "gif": "/wp/nombre-del-wallpaper/preview.gif",
+  "_gif_comment": "Solo para animados (type: 'a'), GIF de preview",
+  "_gif_specs": "Tamaño: 800x450px, duración: 5-10 segundos, optimizado",
+  "_gif_required": "Solo si type = 'a', eliminar si type = 's'",
+  
+  "files": {
+    "4k": "/wp/nombre-del-wallpaper/4k.mp4",
+    "2k": "/wp/nombre-del-wallpaper/2k.mp4",
+    "1080p": "/wp/nombre-del-wallpaper/1080p.mp4"
+  },
+  "_files_comment": "Archivos descargables en diferentes resoluciones",
+  "_files_specs": {
+    "4k": "3840x2160px",
+    "2k": "2560x1440px",
+    "1080p": "1920x1080px"
+  },
+  "_files_format": {
+    "animados": ".mp4 (H.264, 30fps)",
+    "estaticos": ".jpg o .png (alta calidad)"
+  },
+  
+  "taskbar": "/wp/nombre-del-wallpaper/taskbar.json",
+  "_taskbar_comment": "Archivo JSON con configuración de Taskbar (opcional)",
+  "_taskbar_required": "Opcional, eliminar si no aplica",
+  
+  "menu": "/wp/nombre-del-wallpaper/menu.json",
+  "_menu_comment": "Archivo JSON con configuración de Menú Inicio (opcional)",
+  "_menu_required": "Opcional, eliminar si no aplica",
+  
+  "combo": "/wp/nombre-del-wallpaper/combo.png",
+  "_combo_comment": "Imagen de preview de la combinación completa (opcional)",
+  "_combo_specs": "Screenshot mostrando wallpaper + taskbar + menu",
+  "_combo_required": "Opcional, eliminar si no aplica",
+  
+  "description": "Descripción detallada del wallpaper (opcional)",
+  "_description_comment": "Texto descriptivo adicional, eliminar si no se usa",
+  
+  "author": "Nombre del autor (opcional)",
+  "_author_comment": "Créditos del creador original, eliminar si no aplica",
+  
+  "source": "https://url-fuente.com (opcional)",
+  "_source_comment": "URL de la fuente original, eliminar si no aplica",
+  
+  "featured": false,
+  "_featured_comment": "true = aparece en destacados, false = normal",
+  
+  "downloads": 0,
+  "_downloads_comment": "Contador de descargas (opcional, para estadísticas)",
+  
+  "date": "2025-01-15",
+  "_date_comment": "Fecha de publicación (formato: YYYY-MM-DD)",
+  
+  "_final_notes": [
+    "Eliminar todos los campos que empiezan con '_' antes de agregar a list.json",
+    "Eliminar campos opcionales que no se usen (taskbar, menu, combo, etc.)",
+    "Asegurarse de que todos los archivos existan en /public/wp/",
+    "Verificar que el slug sea único",
+    "Optimizar todas las imágenes antes de subir"
+  ]
+}

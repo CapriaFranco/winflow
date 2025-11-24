@@ -1,0 +1,8 @@
+[
+  { "id": "anime", "name": "Anime", "slug": "anime" },
+  { "id": "movies", "name": "Movies", "slug": "movies" },
+  { "id": "games", "name": "Games", "slug": "games" },
+  { "id": "sports", "name": "Sports", "slug": "sports" },
+  { "id": "nature", "name": "Nature", "slug": "nature" },
+  { "id": "tech", "name": "Tech", "slug": "tech" }
+]

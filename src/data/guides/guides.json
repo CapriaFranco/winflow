@@ -1,0 +1,20 @@
+[
+  {
+    "id": "guide-001",
+    "title": "Cómo instalar temas en Windows 11",
+    "slug": "instalar-temas-windows-11",
+    "description": "Guía completa para personalizar Windows 11",
+    "content": "Contenido de la guía...",
+    "tags": ["windows11", "temas"],
+    "date": "2025-01-15"
+  },
+  {
+    "id": "guide-002",
+    "title": "Configurar wallpapers animados",
+    "slug": "wallpapers-animados",
+    "description": "Aprende a usar wallpapers animados",
+    "content": "Contenido de la guía...",
+    "tags": ["wallpapers", "animados"],
+    "date": "2025-01-20"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "wp-001",
+    "title": "Cyberpunk City",
+    "slug": "cyberpunk-city",
+    "type": "a",
+    "category": "tech",
+    "tags": ["dark", "colorful"],
+    "preview": {
+      "avif": "/wp/cyberpunk-city/preview.avif",
+      "webp": "/wp/cyberpunk-city/preview.webp",
+      "png": "/wp/cyberpunk-city/preview.png"
+    },
+    "gif": "/wp/cyberpunk-city/preview.gif",
+    "files": {
+      "4k": "/wp/cyberpunk-city/4k.mp4",
+      "2k": "/wp/cyberpunk-city/2k.mp4",
+      "1080p": "/wp/cyberpunk-city/1080p.mp4"
+    }
+  },
+  {
+    "id": "wp-002",
+    "title": "Mountain Landscape",
+    "slug": "mountain-landscape",
+    "type": "s",
+    "category": "nature",
+    "tags": ["light", "realistic"],
+    "preview": {
+      "avif": "/wp/mountain-landscape/preview.avif",
+      "webp": "/wp/mountain-landscape/preview.webp",
+      "png": "/wp/mountain-landscape/preview.png"
+    },
+    "files": {
+      "4k": "/wp/mountain-landscape/4k.jpg",
+      "2k": "/wp/mountain-landscape/2k.jpg",
+      "1080p": "/wp/mountain-landscape/1080p.jpg"
+    }
+  }
+]
