@@ -107,7 +107,7 @@ Este proyecto está bajo la licencia MIT.
 
 **Yusfix**
 
-- GitHub: [@yusfix](https://github.com/yusfix)
+- GitHub: [@Capri](https://github.com/CapriaFranco)
 
 ---
 
